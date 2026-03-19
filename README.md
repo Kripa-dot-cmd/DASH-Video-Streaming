@@ -2,7 +2,7 @@
 ### CSI_6_SIT Smart Internet Technologies
 
 ## Project Overview
-End-to-end DASH video streaming implementation using Linux VMs, ffmpeg transcoding, Aapache web server, and dash.js player.
+End-to-end DASH video streaming implementation using Linux VMs, ffmpeg transcoding, Apache web server, and dash.js player.
 
 ## System Architecture
 - **Server VM**: Ubuntu Server, Apache2, ffmpeg, iPerf
