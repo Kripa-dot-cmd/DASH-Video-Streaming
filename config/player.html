@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>DASH Player</title>
+	<script src="http://192.168.56.10/dash.all.min.js"></script>
+</head>
+<body>
+	<h1>DASH Video Player</h1>
+	<h2>Video 1</h2>
+	<video id="video1" controls width="640"></video>
+	<h2>Video 2</h2>
+	<video id="video2" controls width="640"></video>
+	<script>
+		var player1 = dashjs.MediaPlayer().create();
+		player1.initialize(document.querySelector("#video1"), "http://192.168.56.10/dash/video1/manifest.mpd", true);
+		
+		var player2 = dashjs.MediaPlayer().create();
+		player2.initialize(document.querySelector("#video2"), "http://192.168.56.10/dash/video2/manifest.mpd", true);
+	</script>
+</body>
+</html>
